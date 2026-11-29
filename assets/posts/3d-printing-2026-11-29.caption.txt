@@ -1,0 +1,30 @@
+90% das peças que falham não têm defeito de impressora. Têm filamento errado. 🎯
+
+PLA, ABS, PETG e TPU lado a lado — e só um deles é a escolha certa pro que você vai imprimir hoje. Salva esse post. 👇
+
+1️⃣ PLA — O FÁCIL (e o traiçoeiro) 🌱
+Imprime liso a 200 °C, não empena, não fede. É o melhor pra começar e pra peça decorativa. O problema: amolece perto de 60 °C. Suporte de celular esquecido no painel do carro vira macarrão em uma tarde de sol. Pra dentro de casa, perfeito. Pro sol brasileiro, não.
+
+2️⃣ ABS — O RESISTENTE QUE EXIGE CÂMARA 🔥
+Aguenta calor de verdade (uns 100 °C) e aceita lixa e acetona pra acabamento liso. Em compensação, racha se pegar vento. Sem gabinete fechado, a peça descola da mesa no meio da impressão. E ventila o ambiente: o cheiro não é só incômodo, é partícula no ar.
+
+3️⃣ PETG — O MEIO-TERMO QUE QUASE NINGUÉM USA DIREITO 💪
+Resistência quase de ABS com facilidade quase de PLA. Aguenta sol, aguenta impacto, não quebra fácil. O preço é o fiapo: ele escorre. Aumenta o retraction, baixa a velocidade uns 20% e imprime bem mais seco que PLA — PETG úmido estala e sai opaco.
+
+4️⃣ TPU — O FLEXÍVEL (o azul da foto) 🫠
+Dobra, estica, volta. Capinha, pé de borracha, vedação. Só que ele não empurra: imprime devagar (20–30 mm/s) e de preferência em extrusora direct drive. No bowden, o filamento encurva dentro do tubo em vez de descer pro bico.
+
+💡 Regra de bolso que resolve a maioria das dúvidas:
+🏠 Vai ficar dentro de casa? PLA.
+☀️ Vai pegar sol, calor ou tranco? PETG.
+🔧 Vai ser peça técnica com acabamento? ABS.
+🤸 Precisa dobrar? TPU.
+
+E vale pros quatro: filamento aberto há semanas é filamento úmido. Sílica no saco ou secadora antes de culpar a impressora. 💧
+
+Me conta aqui 👇
+Qual filamento vive na SUA impressora? E qual você ainda tem medo de testar? 🤔
+
+Comenta que eu respondo um por um! 📌
+
+#impressao3d #impressora3d #filamento #pla #abs #petg #tpu #maker #makerbrasil #impressao3dbrasil #fdm #3dprinting #3dprint #dicas3d #impressao3dcaseira #manufaturaaditiva #pecas3d #tecnologia
