@@ -1,0 +1,27 @@
+Um carretel só. Quatro tipos de peça completamente diferentes. 🤯
+
+Olha a foto: engrenagens funcionais, um vaso facetado, uma miniatura com detalhe de armadura e um suporte de celular. Tudo no mesmo PLA cru, sem pintura, sem pós-processamento. O que muda não é o filamento — é o perfil de fatiamento. 👇
+
+⚙️ ENGRENAGENS — o jogo é a folga
+Engrenagem bonita que não gira é o erro nº 1. O bico "engorda" a peça: um dente modelado no CAD sai ~0,1 mm mais grosso na vida real. Modele com 0,2 mm de folga entre dentes, use 3 perímetros (resistência vem da parede, não do preenchimento) e imprima deitada, nunca em pé — camada de pé racha no eixo.
+
+🏺 VASO FACETADO — modo espiral
+Esse aqui sai em vase mode: uma parede contínua, zero preenchimento, zero costura. Imprime em 40 min e gasta menos de 20 g. Dica: aumenta a largura de extrusão pra 0,6 mm. Parede única e grossa = peça que não amassa na mão.
+
+🪖 MINIATURA — altura de camada manda
+Detalhe de armadura só aparece em 0,12 mm ou menos. Em 0,2 mm o capacete vira um borrão. Custa tempo (3x mais), mas é a diferença entre "deu pra ver" e "que impressão é essa?". Suporte só nos braços, com interface a 0,2 mm de distância.
+
+📱 SUPORTE DE CELULAR — carga real
+Essa peça segura 200 g o dia inteiro, deitada no sentido errado ela quebra na primeira semana. Imprima com as camadas perpendiculares ao esforço e sobe o preenchimento pra 30%. Giroide, sempre.
+
+🔧 E a espátula na foto não é enfeite
+Peça fria sai sozinha. Se você tá fazendo força, tá cedo demais — espera a mesa chegar nos 30 °C e ela solta sem marcar a chapa.
+
+💡 Resumindo: você não precisa de 5 filamentos pra ter 5 resultados. Precisa saber mexer em 3 parâmetros.
+
+Me conta aqui 👇
+Qual dessas 4 você imprimiria HOJE? Engrenagem, vaso, miniatura ou suporte? 🤔
+
+Comenta a sua escolha que eu mando o perfil certinho! 📌
+
+#impressao3d #impressora3d #maker #makerbrasil #impressao3dbrasil #pla #fdm #3dprinting #3dprint #miniaturas3d #engrenagens #vasemode #dicas3d #impressao3dcaseira #manufaturaaditiva #pecas3d #modelagem3d #tecnologia #diy #bambulab
