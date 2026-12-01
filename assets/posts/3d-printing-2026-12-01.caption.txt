@@ -1,0 +1,27 @@
+Esse é o ponto mais quente da impressão 3D — literalmente. 🔥
+
+Um close no bico extrudando filamento derretido. Parece mel escorrendo, mas aqui tem 0,4 mm de diâmetro, uns 210 °C e o lugar onde 90% dos problemas de impressão nascem (e morrem). Vamos de aula rápida? 👇
+
+🟡 O FIO QUE SAI NÃO É DO TAMANHO DO BICO
+Bico de 0,4 mm não imprime linha de 0,4 mm. O padrão é extrudar a 0,42–0,45 mm de largura, porque a camada precisa ser esmagada contra a anterior pra colar. Linha redondinha e sem esmagamento = peça que descama no uso.
+
+🟤 ESSA CROSTA ESCURA NO LATÃO NÃO É ENFEITE
+É filamento queimado acumulado por fora. Ele descola no meio da impressão e cai como pontinho preto na peça. Limpa com escova de latão (nunca de aço!) com o hotend a 200 °C — 10 segundos resolvem.
+
+⚙️ LATÃO x AÇO ENDURECIDO
+Latão conduz melhor o calor e é o melhor custo-benefício pra PLA, PETG e ABS. Mas se você imprime filamento com carbono, fibra de vidro ou brilho metálico, o latão vira pó em poucas horas. Nesses casos: bico de aço endurecido, sem conversa.
+
+🌡️ AQUELA FUMACINHA AO REDOR
+Um pouco de vapor é normal. Mas MUITA fumaça com cheiro forte quase sempre é vazamento entre o bico e a garganta: o plástico sai por onde não devia e vira um bolo no bloco. Correção: apertar o bico a quente.
+
+🔧 ENTUPIU? NÃO FORCE
+Quase nunca é sujeira — é calor subindo pelo tubo (heat creep). Confere se a ventoinha do dissipador gira o tempo todo. Depois faz um cold pull: aquece a 230 °C, esfria até 90 °C e puxa o filamento firme. Sai um molde da garganta com a sujeira grudada. 😮
+
+💡 Regra de ouro: bico é consumível. Troca a cada ~300 h (ou antes, em filamento abrasivo). É a peça de R$ 15 que decide a qualidade de todas as suas impressões.
+
+Me conta aqui 👇
+Você já trocou o bico da sua impressora alguma vez? Ou tá imprimindo com o original de fábrica até hoje? 😅
+
+Comenta que eu te ajudo a escolher o seu! 📌
+
+#impressao3d #impressora3d #maker #makerbrasil #impressao3dbrasil #pla #petg #abs #fdm #3dprinting #3dprint #hotend #bico #nozzle #dicas3d #manutencao3d #impressao3dcaseira #manufaturaaditiva #pecas3d #tecnologia #diy #bambulab
