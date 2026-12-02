@@ -1,0 +1,28 @@
+Essa treliça frágil aí embaixo não vai pra lugar nenhum — e é justamente esse o trabalho dela. 🏗️
+
+O que você está vendo é o suporte sendo construído sob uma saliência da peça. Ele nasce pra morrer: existe só pra segurar o plástico no ar até a camada de cima endurecer. Depois vai pro lixo. Bora entender? 👇
+
+📐 A REGRA DOS 45°
+Até 45° de inclinação, cada camada se apoia o suficiente na anterior e imprime sem ajuda. Passou disso, o bico começa a depositar filamento no vazio — e aí ou entra suporte, ou a peça vira espaguete.
+
+🌉 PONTE NÃO É SALIÊNCIA
+Vão apoiado dos dois lados (ponte) a impressora resolve sozinha até uns 5 cm, esticando o fio com ventoinha no talo. Saliência solta de um lado só é que precisa de suporte. Muita gente põe suporte onde não precisa e só gasta filamento.
+
+🌳 ÁRVORE x NORMAL
+Suporte normal é grade reta: mais firme, gasta mais, marca mais. Árvore (como o da foto) cresce em galhos que tocam a peça em poucos pontos: economiza até 40% de material e sai muito mais fácil. Pra figuras e orgânicos, árvore ganha sempre.
+
+🪄 O SEGREDO É O Z DISTANCE
+É a folga entre o topo do suporte e a peça. Deixa igual à altura de camada (0,2 mm costuma ser perfeito). Zero = suporte soldado, você quebra a peça tentando tirar. Muito alto = a camada de cima cai no vazio.
+
+🔄 GIRE ANTES DE SUPORTAR
+Antes de clicar em "suportes", tente girar o modelo. Às vezes 30° de rotação eliminam 80% dos suportes — menos filamento, menos tempo, acabamento muito melhor.
+
+🧊 ÁGUA MORNA AJUDA
+Suporte teimoso? Mergulha a peça em água a uns 50 °C por 2 minutos. O PLA amolece de leve e a treliça sai quase inteira, sem alicate e sem crateras.
+
+Me conta aqui 👇
+Você é time SUPORTE ÁRVORE ou time SUPORTE NORMAL? E qual foi a peça mais difícil de limpar que já saiu da sua impressora? 😅
+
+Comenta que eu respondo! 📌
+
+#impressao3d #impressora3d #maker #makerbrasil #impressao3dbrasil #suportes #pla #petg #fdm #3dprinting #3dprint #dicas3d #slicer #orcaslicer #bambulab #modelagem3d #manufaturaaditiva #pecas3d #tecnologia #diy #impressao3dcaseira #prototipagem

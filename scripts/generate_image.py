@@ -12,9 +12,10 @@ load_dotenv(Path(__file__).resolve().parent.parent / ".env")
 
 API_KEY = os.getenv("OPENAI_API_KEY")
 API_URL = "https://api.openai.com/v1/images/generations"
-# gpt-image-1 foi descontinuado (a API responde "model does not exist");
-# gpt-image-1.5 e o sucessor direto e aceita os mesmos tamanhos/qualidades.
-MODEL = "gpt-image-1.5"
+# gpt-image-1 e gpt-image-1.5 foram descontinuados (a API responde
+# "model does not exist"). A familia gpt-image-2.x e a sucessora e aceita os
+# mesmos tamanhos/qualidades.
+MODEL = "gpt-image-2.6-sunburst"
 SIZES = {"square": "1024x1024", "portrait": "1024x1536", "landscape": "1536x1024"}
 # Guarda a ultima cena sorteada para nao repetir a mesma no post seguinte.
 # Precisa ser commitado junto com a imagem: cada execucao agendada roda num
