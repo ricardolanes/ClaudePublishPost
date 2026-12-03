@@ -1,0 +1,30 @@
+Esse gesto aqui todo maker conhece: pegar a peça ainda morna e levantar contra a luz. 🔦
+
+Não é pose pra foto. É inspeção. Em 10 segundos olhando no contraluz você descobre coisas que o slicer nunca vai te contar. Olha o que eu procuro nessa hora 👇
+
+🔍 1. LINHAS DE CAMADA UNIFORMES
+Passe o polegar de cima a baixo. Se tem uma faixa com linhas mais grossas ou mais brilhantes, é sub ou superextrusão naquela altura — quase sempre filamento úmido ou mudança de velocidade brusca no perfil.
+
+💡 2. LUZ ATRAVESSANDO ONDE NÃO DEVIA
+Peça branca contra a lâmpada entrega tudo. Pontinho claro no meio da parede = vazio entre perímetro e preenchimento. Aumenta pra 3 perímetros ou liga o "ironing" só no topo.
+
+📐 3. OS REFORÇOS TRIANGULARES
+Repara nas duas nervuras ligando o furo à base. É aí que mora a resistência dessa peça. Suporte de rolamento sem nervura racha na primeira carga lateral — e racha SEMPRE na linha de camada.
+
+🕳️ 4. FURO REDONDO DE VERDADE?
+Furo impresso na vertical sempre sai menor que o do CAD (~0,2 mm a menos, por causa da compensação de canto do bico). Se o eixo tem que entrar, modele com folga ou passe uma broca. Paquímetro na bancada não é enfeite. 📏
+
+🌡️ 5. CALOR = DEFORMAÇÃO
+Peça quente ainda está acomodando. Se você apertar agora, marca. Deixa esfriar os 5 minutinhos antes de medir qualquer coisa.
+
+⚙️ BÔNUS: ORIENTAÇÃO É TUDO
+Essa peça foi impressa deitada, com as camadas perpendiculares ao esforço do parafuso. Em pé ela sairia mais bonita — e quebraria com metade da força. Beleza x resistência: escolha consciente, nunca padrão do slicer.
+
+A peça perfeita não sai da impressora. Sai da terceira tentativa, depois de você ter olhado bem pra primeira. 💪
+
+Me conta aqui 👇
+Qual é o SEU ritual quando tira uma peça da mesa? Contraluz, paquímetro, ou já sai testando na mão mesmo? 😄
+
+Comenta que eu respondo todo mundo! 📌
+
+#impressao3d #impressora3d #maker #makerbrasil #impressao3dbrasil #pla #petg #fdm #3dprinting #3dprint #dicas3d #prototipagem #pecas3d #manufaturaaditiva #modelagem3d #engenharia #impressao3dcaseira #oficina #diy #tecnologia #bambulab #slicer
