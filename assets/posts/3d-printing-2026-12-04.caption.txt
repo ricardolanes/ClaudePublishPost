@@ -1,0 +1,30 @@
+Tem coisa mais hipnótica que isso? 🌀 Luz baixa, LED ligado, e a impressora desenhando um vaso torcido camada por camada. Já perdi noite de sono só assistindo.
+
+Mas olha só o que essa foto conta pra quem sabe ler 👇
+
+🔥 1. O VENTILADOR É O HERÓI DA HISTÓRIA
+Repara no cooler apontado pro bico. Numa peça torcida, cada camada fica levemente pra fora da anterior — é um overhang suave e CONTÍNUO. Sem 100% de ventilação, o plástico escorrega antes de solidificar e a espiral vira uma bagunça derretida.
+
+🔺 2. ISSO NÃO É "MODO VASO"
+Olha lá em cima: dá pra ver o preenchimento triangular na boca da peça. Vaso em espiral (spiralize) tem parede única e zero infill. Aqui tem perímetro de verdade + preenchimento — mais forte, mais lento, e aguenta ser usado como porta-treco sem amassar na mão.
+
+🧵 3. A COSTURA SUMIU (DE PROPÓSITO)
+Aquela cicatriz vertical que aparece em todo cilindro? Numa geometria torcida ela acompanha a torção e se espalha pela peça inteira. É o jeito mais barato de esconder Z-seam: deixa a modelagem resolver o que o slicer não resolve. 😏
+
+🌡️ 4. AQUELE FIOZINHO DE FUMAÇA
+Normal em PETG. Mas se virar fumaça densa + estalinho, para tudo: filamento molhado. 4h a 50°C na secadora e a próxima sai com outro brilho.
+
+✨ 5. BRILHO = TEMPERATURA CERTA
+Esse acabamento acetinado uniforme é sinal de fluxo estável. Linha fosca e opaca no meio da peça quase sempre é bico esfriando por velocidade alta demais num trecho curvo.
+
+🛠️ DICA DE OURO
+Peça curva = reduz a aceleração pra 2000-3000 mm/s². Perde uns minutos e ganha superfície que parece injetada. Velocidade máxima é ótima pra protótipo, péssima pra vitrine.
+
+A impressora não faz mágica. Ela só executa, com paciência infinita, as decisões que você tomou no slicer. 💪
+
+Me conta aqui 👇
+Você fica assistindo a impressão ou liga e vai dormir? E qual foi a peça que você MAIS curtiu ver nascendo? 😄
+
+Comenta que eu respondo todo mundo! 📌
+
+#impressao3d #impressora3d #maker #makerbrasil #impressao3dbrasil #pla #petg #fdm #3dprinting #3dprint #dicas3d #prototipagem #pecas3d #manufaturaaditiva #modelagem3d #vaso3d #impressao3dcaseira #oficina #diy #tecnologia #bambulab #slicer
