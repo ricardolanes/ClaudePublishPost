@@ -1,0 +1,29 @@
+Isso aqui é o lugar onde a impressão de verdade acontece: 0,4 mm de latão e plástico derretido saindo a 210 °C. 🔥 Dá até pra ouvir o chiado, né?
+
+Essa macro conta mais sobre impressão 3D do que muita aula. Olha com calma 👇
+
+🟣 1. O "COTOVELO" DO FILAMENTO
+Repara que o fio não cai reto: ele sai do bico e vira pro lado, formando uma curvinha brilhante. Isso é bom sinal! Significa que o material está sendo PRENSADO contra a camada de baixo, e não só despejado. É essa pressão que gruda uma camada na outra e dá resistência à peça.
+
+✨ 2. BRILHO MOLHADO = AINDA LÍQUIDO
+Aquela parte espelhada é plástico que ainda não solidificou. Em poucos segundos ele apaga e vira fosco. Se a SUA peça fica brilhante demais o tempo todo, a ventilação provavelmente está baixa.
+
+🔻 3. O BICO ESTÁ SUJO (e isso importa)
+Vê aquela crosta escura no cone de latão? É filamento carbonizado. Ele desgruda sem avisar e cai no meio da peça como um pontinho preto. Limpa o bico quente com uma escova de latão a cada troca de cor.
+
+🔺 4. O TRIÂNGULO DO LADO ESQUERDO
+Aquilo não é a peça quebrada: é o preenchimento interno aparecendo. Peça impressa não é maciça — é casca + estrutura interna. 15% de infill já segura tranquilo a maioria dos projetos.
+
+💨 5. AQUELE VAPORZINHO
+Normal: é umidade evaporando. Mas se virar "pipoca" estalando, o filamento bebeu água. Secadora, 4h, e a peça muda de vida.
+
+🛠️ DICA DE OURO
+Se as camadas estão bem visíveis e separadas como na foto, abaixe 5 °C ou reduza a velocidade antes de mexer em qualquer outra coisa. 90% dos problemas de adesão entre camadas morrem aí.
+
+Camada por camada, paciência vira peça. 💪
+
+Me conta 👇 você já limpou o bico esse mês ou tá fingindo que não viu? 😅
+
+Comenta aqui que eu respondo todo mundo! 📌
+
+#impressao3d #impressora3d #maker #makerbrasil #impressao3dbrasil #pla #petg #fdm #3dprinting #3dprint #dicas3d #prototipagem #pecas3d #manufaturaaditiva #modelagem3d #hotend #bico04 #impressao3dcaseira #oficina #diy #tecnologia #macro
