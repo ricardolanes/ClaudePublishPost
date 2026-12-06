@@ -1,0 +1,33 @@
+A primeira camada é o contrato da impressão: se ela sai assim, dourada e sem falha, o resto é só tempo. ⏳✨
+
+Olha essa foto com calma, porque tem MUITA informação aqui 👇
+
+🟡 1. AS LINHAS ESTÃO SE TOCANDO
+Repara que o preenchimento diagonal forma uma superfície quase lisa, sem valinha entre um fio e outro. Isso é altura de camada certa + fluxo certo. Se na sua aparecem sulcos fundos entre as linhas, o bico está ALTO demais. Se o plástico borra e forma ondinhas, está BAIXO demais.
+
+🔲 2. O CONTORNO SAIU ANTES
+Aquela moldura que fecha o quadrado é o perímetro. Ele é impresso primeiro justamente pra "segurar" o preenchimento dentro. Canto quadrado e bem definido como esse = mesa nivelada de verdade.
+
+🧲 3. A TEXTURA DA MESA É AMIGA
+Aquele granulado preto é chapa PEI texturizada. Ela agarra o PLA quente e solta a peça sozinha quando esfria. Sem cola, sem espátula, sem drama. Só mantém limpa: álcool isopropílico a cada 3 ou 4 impressões.
+
+🌡️ 4. SEGREDO QUE POUCA GENTE USA
+Imprima a primeira camada a 20 mm/s. Só ela. Perde 2 minutos e ganha a impressão inteira. Velocidade alta na base é a causa nº 1 de peça descolando no meio da noite.
+
+🧽 5. DEDO NA MESA = PEÇA NO LIXO
+A gordura da mão é invisível e arruína a aderência. Pegue a chapa sempre pelas bordas.
+
+🛠️ CHECKLIST DA PRIMEIRA CAMADA PERFEITA
+✅ Mesa limpa
+✅ Nivelamento refeito depois de qualquer transporte
+✅ 60 °C na mesa pro PLA
+✅ Primeira camada lenta
+✅ E o mais importante: FIQUE OLHANDO os primeiros 2 minutos
+
+Essa é a regra que me poupou mais filamento na vida: se a primeira camada estiver feia, cancele AGORA. Nenhuma impressão se recupera de uma base ruim. 💪
+
+Me conta 👇 você assiste a primeira camada ou aperta "imprimir" e sai de perto? 😅
+
+Comenta aqui que eu respondo todo mundo! 📌
+
+#impressao3d #impressora3d #maker #makerbrasil #impressao3dbrasil #primeiracamada #pla #petg #fdm #3dprinting #3dprint #dicas3d #prototipagem #pecas3d #manufaturaaditiva #modelagem3d #nivelamento #mesaaquecida #pei #impressao3dcaseira #oficina #diy #tecnologia
