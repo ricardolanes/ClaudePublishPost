@@ -1,0 +1,33 @@
+Filamento translúcido é o detector de mentiras da impressão 3D. 💚 Ele acende por dentro e entrega TODO defeito que o opaco esconderia.
+
+Essa peça verde saiu bonita, mas repara no que a foto conta 👇
+
+💡 1. A LUZ ATRAVESSA = AUDITORIA GRÁTIS
+Num PLA preto você nunca percebe uma sub-extrusão leve. No translúcido, camada com fluxo baixo vira uma FAIXA mais clara — parede fina deixa passar mais luz. Aqui o brilho é uniforme de cima a baixo: fluxo constante do início ao fim.
+
+🌀 2. ISSO É MODO VASO DE VERDADE
+Repara na boca da peça: parede única, sem preenchimento, sem costura. O bico sobe numa espiral contínua e NUNCA para. Zero retração, zero Z-seam. É a impressão mais limpa que o FDM sabe fazer.
+
+🎈 3. A BARRIGA É O TESTE DIFÍCIL
+Essa curva abre pra fora — cada camada nasce um pouco além da anterior. Sem ventilador soprando 100%, o plástico escorre antes de endurecer e a barriga desaba. O cooler ali do lado é o que segura essa silhueta.
+
+📎 4. OS CLIPES NÃO SÃO ENFEITE
+Eles prendem a chapa, mas ajuste a área de impressão pra não bater neles. Bico colidindo com clipe às 3h da manhã é um barulho que você nunca esquece. 😬
+
+🔗 5. CORREIA FROUXA ARRUÍNA ESPIRAL
+Em peça curva, folga na correia vira ondulação na parede. Dedilha a correia: ela deve soltar um tom grave, não ficar mole feito cadarço.
+
+🛠️ RECEITA DO VASO PERFEITO
+✅ Modo vaso (spiralize) ligado
+✅ Camada de 0,28 a 0,32 mm — grossa deixa a parede mais forte
+✅ Largura de extrusão 0,6 mm num bico 0,4
+✅ Ventilação 100%
+✅ Velocidade constante, sem aceleração brusca
+
+⚠️ Aviso honesto: modo vaso NÃO é estanque sozinho. Pra segurar água, passe epóxi por dentro ou use como cachepô com um copo plástico dentro. 💪
+
+Me conta 👇 você já imprimiu em modo vaso? E qual translúcido é o seu favorito: verde, âmbar ou azul? 😄
+
+Comenta aqui que eu respondo todo mundo! 📌
+
+#impressao3d #impressora3d #maker #makerbrasil #impressao3dbrasil #modovaso #vaso3d #pla #petg #fdm #3dprinting #3dprint #dicas3d #prototipagem #pecas3d #manufaturaaditiva #modelagem3d #impressao3dcaseira #oficina #diy #tecnologia #slicer
