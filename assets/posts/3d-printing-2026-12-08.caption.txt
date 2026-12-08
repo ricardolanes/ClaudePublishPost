@@ -1,0 +1,29 @@
+Essa peça amarela custou menos de R$ 3 de filamento e substituiu um suporte de mancal que ia sair R$ 90 na loja. 💛
+
+Mas a pergunta que todo mundo faz quando vê isso é sempre a mesma: "tá, mas AGUENTA?" 🤔
+
+Aguenta sim — desde que você acerte 5 coisas. E nenhuma delas é "aumentar o preenchimento" 👇
+
+🧱 1. PAREDE SEGURA. PREENCHIMENTO NÃO.
+Esse é o maior mito do hobby. Peça com 3 perímetros e 20% de infill é MUITO mais resistente que uma com 2 perímetros e 50%. A carga caminha pela casca, não pelo miolo. Mexa nas paredes primeiro: gasta menos plástico e menos tempo. ⏱️
+
+📐 2. AS NERVURAS NÃO SÃO ENFEITE
+Repara nos dois triângulos ligando o cilindro à base. Sem eles, o esforço do eixo faz alavanca e a peça racha bem na junção. Triângulo é a forma que não deforma — por isso aparece em ponte, em guindaste e nessa peça aqui. 📏
+
+🔄 3. ORIENTAÇÃO DECIDE SE QUEBRA OU NÃO
+Impressa deitada, como essa, as camadas ficam atravessadas ao esforço. Em pé ela sairia mais lisa e quebraria com metade da força — camada se descola bem mais fácil do que se rompe. Beleza e resistência quase sempre pedem posições diferentes. Escolha consciente! ⚙️
+
+🕳️ 4. FURO VERTICAL SAI MENOR. SEMPRE.
+Furo impresso na vertical fecha uns 0,2 mm por causa da compensação de canto do bico. Se o rolamento precisa entrar justo, modele com folga ou passe uma broca depois. Paquímetro na bancada não é decoração. 🔧
+
+🌡️ 5. PLA É FORTE — MAS ODEIA CALOR
+Pra peça funcional em temperatura ambiente, PLA entrega resistência de sobra. Agora se vai pegar sol no carro ou ficar perto de motor, vai de PETG ou ASA. PLA amolece a partir de uns 60 °C e sua peça vira macarrão. 🍝
+
+A impressão 3D ficou boa demais pra gente usar ela só pra fazer bibelô. Peça funcional é onde ela brilha de verdade. ✨
+
+Me conta aqui 👇
+Qual foi a peça mais ÚTIL que você já imprimiu? Aquela que resolveu um problema real e você usa até hoje? 😄
+
+Comenta que eu quero ver! 📌
+
+#impressao3d #impressora3d #maker #makerbrasil #impressao3dbrasil #pla #petg #fdm #3dprinting #3dprint #pecafuncional #dicas3d #prototipagem #pecas3d #manufaturaaditiva #modelagem3d #engenharia #impressao3dcaseira #oficina #diy #faievoce #tecnologia #bambulab #slicer
