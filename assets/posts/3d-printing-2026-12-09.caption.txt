@@ -1,0 +1,28 @@
+Olha o tamanho da obra que a impressora levantou só pra conseguir imprimir no ar. 🏗️
+
+Essa treliça turquesa não faz parte da peça: nasce pra ser arrancada e jogada fora. E mesmo assim é ela que decide se a sua saliência sai lisinha ou vira franja de espaguete. 👇
+
+🎯 SUPORTE NÃO SEGURA PESO — ELE DÁ CHÃO PRO BICO
+O pulo do gato que quase ninguém explica: plástico quente não pesa quase nada. O suporte não aguenta carga, ele só cria um lugar onde o fio possa encostar. Por isso é fino, oco e frágil assim. Suporte forte demais = peça destruída na hora de tirar. 💥
+
+🧊 A CAMADA DE INTERFACE MUDA TUDO
+É a "tampa" densa no topo do suporte, logo abaixo da peça. Sem ela, a superfície de baixo sai com cara de rede de pescador. Ative a interface com 2 ou 3 camadas a ~80% de densidade: gasta pouquíssimo filamento e transforma o acabamento. 🪄
+
+↔️ TEM FOLGA NO Z. TEM FOLGA NO XY TAMBÉM.
+Todo mundo ajusta a vertical e esquece a horizontal. O XY separation afasta o suporte das paredes laterais. Apertado demais, ele solda na lateral e deixa cicatriz feia. Uns 0,35 mm resolvem. 📏
+
+🖌️ PINTE OS SUPORTES NA MÃO
+Slicer moderno tem pincel de suporte. Em vez de deixar o programa encher a peça inteira de treliça, pinte só os dois ou três pontos que realmente precisam. Menos filamento, menos tempo, menos cicatriz. ⏱️
+
+✂️ O TRUQUE QUE QUASE NINGUÉM USA: CORTE A PEÇA
+Saliência impossível? Corta o modelo em duas partes, imprime cada uma apoiada na mesa e cola depois. Zero suporte e acabamento perfeito nos dois lados. 5 minutos a mais no slicer economizam 1 hora de impressão. 🔧
+
+🔍 E ACEITE: VAI MARCAR
+Onde o suporte encosta, marca. Sempre. O segredo não é eliminar a marca, é escolher ONDE ela fica. Gire a peça pra cicatriz cair na face que ninguém vai ver. 😉
+
+Me conta aqui 👇
+Qual peça mais te fez perder a paciência na hora de tirar o suporte? 😤
+
+Comenta que eu quero saber! 📌
+
+#impressao3d #impressora3d #maker #makerbrasil #impressao3dbrasil #suportes3d #pla #petg #fdm #3dprinting #3dprint #slicer #dicas3d #prototipagem #pecas3d #manufaturaaditiva #modelagem3d #impressao3dcaseira #oficina #diy #faievoce #tecnologia #bambulab #acabamento
