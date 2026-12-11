@@ -1,0 +1,34 @@
+Isso não é bagunça na bancada. É o boletim da sua impressora. 📋
+
+Cada peça desse flat lay testa UMA habilidade diferente da máquina. Junte as sete e você sabe exatamente onde seu setup está bom e onde está mentindo pra você 👇
+
+🧊 CUBO XYZ — DIAGNÓSTICO DE 20 MINUTOS
+Meça os três lados com paquímetro e compare com 20 mm. Sobrou material? Over-extrusion. Um eixo maior que o outro? Correia frouxa. É o exame de sangue da impressora, e gasta menos de 5 g. 📏
+
+⚙️ ENGRENAGENS — TESTE DE TOLERÂNCIA
+Encaixou e travou? Folga apertada demais. Deixe 0,2 mm entre dente e furo. Peça funcional não é sobre detalhe bonito, é sobre dimensão que bate. 🔩
+
+🐙 POLVO ARTICULADO — PRINT-IN-PLACE
+Sai da mesa já se mexendo, sem montagem. O segredo são as dobradiças com folga mínima impressa junto. Se travar tudo numa peça só, o problema quase sempre é elephant foot na primeira camada. 🦶
+
+🚢 BARQUINHO — O CLÁSSICO QUE EXPÕE TUDO
+Chaminé torta = cooling fraco. Janela borrada = retração errada. Casco com ondulação = ringing. É o teste mais honesto que existe, e dura 50 minutos. 🔍
+
+⚔️ MINIATURA — DETALHE FINO
+Rosto e dobra de capa só aparecem em camada baixa (0,12 mm) e velocidade reduzida. Aqui quem manda é a paciência. 🐢
+
+🏺 VASO EM ESPIRAL — VASE MODE
+Parede única, sem costura, uma espiral contínua do início ao fim. Rápido, barato e o jeito mais fácil de impressionar quem nunca viu uma 3D de perto. 🌀
+
+📱 SUPORTE DE CELULAR — GEOMETRIA ESPERTA
+Colmeia porque hexágono distribui carga melhor e economiza material. Resistência não vem de encher de plástico, vem de preencher direito. 🧠
+
+🔪 E A ESPÁTULA? É A MAIS IMPORTANTE
+Nenhuma dessas sai da mesa sem ela. Espere esfriar e a peça solta quase sozinha. Força bruta em mesa quente arranca PEI e machuca a mão. 🩹
+
+Me conta aqui 👇
+Qual foi a PRIMEIRA peça que você imprimiu? 🖨️
+
+Comenta que eu respondo todo mundo! 📌
+
+#impressao3d #impressora3d #maker #makerbrasil #impressao3dbrasil #pla #fdm #3dprinting #3dprint #benchy #calibracao3d #dicas3d #pecas3d #printinplace #manufaturaaditiva #modelagem3d #impressao3dcaseira #oficina #diy #faievoce #tecnologia #bambulab
