@@ -1,0 +1,33 @@
+Branco perolado é o filamento mais honesto que existe. 🤍 Ele não esconde NADA — cada falha vira uma sombra atravessando a curva.
+
+Essa torção saindo do bico agora 👇
+
+🌀 1. A TORÇÃO NÃO É ENFEITE
+Cada camada gira alguns graus sobre a anterior. Isso distribui o balanço ao longo de TODA a volta em vez de concentrar num ponto. Resultado: espiral que parece impossível e sai sem um suporte sequer.
+
+✨ 2. SILK/PÉROLA É O MODO DIFÍCIL
+O brilho funciona como espelho curvo. Ghosting depois de uma virada brusca, Z-wobble, fuso torto — tudo isso vira faixa escura horizontal cortando o desenho. Em PLA fosco você nunca enxergaria. Aqui a peça te entrega.
+
+🎈 3. A CINTURA É FÁCIL, A ABERTURA NÃO
+Fechar pra dentro o FDM faz dormindo. O problema é onde a parede volta a abrir: cada camada nasce pra fora da anterior e, sem ventilador em 100%, o plástico escorre antes de endurecer. Silk amolece mais que PLA comum — capricha no cooler.
+
+💨 4. AQUELA FUMACINHA
+Um fiozinho de vapor é normal. Agora, se vier junto com estalos e a parede sair áspera, é filamento úmido. Silk e perolado bebem umidade rápido. 4h a 45 °C na secadora e a peça volta a brilhar.
+
+📎 5. A CHAPA TEXTURIZADA AJUDA
+Mais área de contato = menos chance de descolar numa peça alta e estreita como essa. Só limpe com álcool isopropílico: gordura de dedo é a causa nº 1 de peça que solta na camada 40.
+
+🛠️ RECEITA PRA ESSA PEÇA
+✅ Modo vaso ligado
+✅ Camada 0,3 mm, extrusão 0,6 mm em bico 0,4
+✅ Ventilação 100% depois da 3ª camada
+✅ Velocidade constante — aceleração brusca vira marca no brilho
+✅ Nozzle 215 °C (silk pede um pouco mais que PLA)
+
+⚠️ Honestidade: modo vaso não segura água sozinho. Epóxi por dentro ou copo plástico de cachepô. 💪
+
+Me conta 👇 qual seu silk favorito: perolado, cobre ou aquele que muda de cor no ângulo? 😄
+
+Comenta aqui que eu respondo todo mundo! 📌
+
+#impressao3d #impressora3d #maker #makerbrasil #impressao3dbrasil #modovaso #vaso3d #silkpla #pla #fdm #3dprinting #3dprint #dicas3d #prototipagem #pecas3d #manufaturaaditiva #impressao3dcaseira #oficina #diy #tecnologia #slicer
