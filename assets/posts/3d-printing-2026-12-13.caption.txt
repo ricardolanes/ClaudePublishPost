@@ -9,16 +9,13 @@ Com a luz de lado, cada camada vira uma listra. Listras iguais do começo ao fim
 Vire a peça até a lâmpada bater por trás. Se escapar luz onde deveria ser sólido, você tem vão entre perímetros. Numa peça funcional isso é a trinca de amanhã. Sobe pra 3 paredes ou aumenta o fluxo 2%. ⚠️
 
 🦶 3. OLHE A BASE DE PERFIL
-A primeira camada esparramada (pé de elefante) faz a peça não assentar reta. Chanfro de 0,2 mm no slicer ou baixa 5 °C na mesa resolve. Numa flange como essa, base torta = parafuso forçando desde o primeiro aperto. 🔩
+A primeira camada esparramada (pé de elefante) faz a peça não assentar reta. Chanfro de 0,2 mm no slicer ou 5 °C a menos na mesa resolve. Numa flange como essa, base torta = parafuso forçando desde o primeiro aperto. 🔩
 
 🕳️ 4. FURO SÓ EXISTE DEPOIS DO PAQUÍMETRO
 Furo vertical sempre sai menor que o desenho. Olhar não resolve: mede. Rolamento justo pede broca na mão, nunca marreta. 📏
 
 📐 5. NERVURA É ONDE A LUZ DENUNCIA
 Os triângulos que ligam o cilindro à base impedem a peça de rachar na junção. Contra a luz dá pra ver se a parede deles fechou mesmo ou virou véu. 🔍
-
-🍑 BÔNUS DA COR
-Tom salmão/coral é um ótimo detetive: claro pra mostrar sombra de camada, saturado pra não apagar detalhe na foto. 📸
 
 ⏱️ CHECKLIST DE 30 SEGUNDOS
 ✅ Luz de lado: listras uniformes?
