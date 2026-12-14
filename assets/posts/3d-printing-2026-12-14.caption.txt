@@ -1,0 +1,26 @@
+46,8 gramas. 1 h 24 min restando. 58% concluído. A telinha da A1 está te entregando um orçamento completo — e quase ninguém lê. 🧡📱
+
+Esse vaso laranja aí em cima vai custar menos de R$ 6, e dá pra saber isso sem calculadora. Te mostro 👇
+
+1️⃣ GRAMA É DINHEIRO, WATT É QUASE NADA ⚖️
+Carretel de 1 kg a R$ 110 → R$ 0,11 por grama. 46,8 g × 0,11 = R$ 5,15 de plástico. Energia? Uma A1 fica perto de 100 W: 4 horas não chegam a R$ 0,30. O que encarece peça não é a conta de luz — é a que falha nos últimos 10% e você reimprime.
+
+2️⃣ O TEMPO RESTANTE MENTE (E TEM MOTIVO) ⏱️
+Esse "1 h 24" é recalculado pela velocidade média do que já passou. Quando a peça afina lá em cima, sobram movimentos curtos, a máquina acelera menos e o número ESTICA. Já viu faltar 10 min por 25 minutos seguidos? É isso. Pra planejar o dia, confia no slicer.
+
+3️⃣ 58% NÃO É 58% DO RISCO 🎢
+Progresso ali é fração de camada, não de perigo. Quase todo fracasso mora nos primeiros 5%: primeira camada solta, bico entupido, mesa com gordura de dedo. Passou dos 10% colado e liso? Pode ir dormir tranquilo.
+
+4️⃣ O NÚMERO QUE FALTA NA TELA 🔍
+Nenhuma impressora mostra quanto filamento ainda sobra no carretel. Pesa o carretel, anota no rótulo com caneta e confere antes de peça longa. Acabar filamento às 3 da manhã é evitável com uma balança de cozinha.
+
+💡 REGRA RÁPIDA DE ORÇAMENTO
+(gramas × preço por grama) + 20% de margem pra falha + seu tempo de pós-processamento. Se for vender, nunca cobre só o plástico — cobra a hora que você passa lixando, colando e pintando. É ali que mora o lucro.
+
+Para 10 segundos na frente da sua impressora hoje e lê a tela de verdade. Ela te conta o custo da peça antes mesmo de ela existir. ✨
+
+Me conta 👇 por quanto você venderia esse vaso?
+
+Comenta aqui que eu respondo todo mundo! 📌
+
+#impressao3d #impressora3d #bambulab #bambulaba1 #maker #makerbrasil #impressao3dbrasil #pla #fdm #3dprinting #3dprint #vaso3d #manufaturaaditiva #impressao3dcaseira #oficina #diy #tecnologia #slicer #precificacao
