@@ -1,0 +1,26 @@
+Entra com 1,75 mm. Sai com 0,4 mm. Tudo o que acontece no meio decide se a sua peça presta. 🔥⚙️
+
+Essa macro mostra onde a impressão começa de verdade: duas engrenagens mordendo o filamento e empurrando ele pro hotend. Sem bomba, sem pressão de ar. Só um motorzinho, dois dentes de metal e um fio de plástico. 👇
+
+1️⃣ A CONTA DA COMPRESSÃO 📐
+Um fio de 1,75 mm tem 2,4 mm² de seção. O furo do bico de 0,4 mm tem 0,13 mm² — quase 19 vezes menor. Pra cada 1 mm que as engrenagens empurram, saem ~19 mm de extrudado. Um errinho na tração vira milímetros de material errado na peça. Por isso calibrar fluxo muda tudo.
+
+2️⃣ VELOCIDADE NÃO É O LIMITE, VAZÃO É 🌡️
+Sua impressora não imprime "a 300 mm/s". Ela derrete uma quantidade de plástico por segundo (mm³/s). Hotend comum dá conta de 10 a 15; os de alta vazão passam de 25. Acima disso o fio entra frio no meio e a camada sai subextrudada mesmo com tudo "certo" na tela. Quer correr mais? Sobe a temperatura antes.
+
+3️⃣ O CORTE EM 45° NÃO É FRESCURA ✂️
+Na hora de carregar, corte a ponta na diagonal. Ponta reta amassada vira um "cogumelo" que trava na entrada do tubo guia — e você passa 20 minutos achando que é bico entupido quando o problema está 15 cm antes.
+
+4️⃣ ENGRENAGEM LIMPA, PEÇA LIMPA 🪥
+Pó de plástico entre os dentes é a falha mais barata de resolver e a mais ignorada. Escova de dentes seca, 30 segundos, máquina desligada, a cada troca de carretel.
+
+💡 TESTE DO CUBO OCO
+Imprima um cubo de 20 mm, só parede, 2 perímetros, sem topo. Meça com paquímetro: mais grosso = fluxo alto; mais fino = fluxo baixo. Ajuste 2% por vez no slicer. Dez minutos que consertam todas as próximas.
+
+A peça bonita não nasce no bico. Nasce aqui, nessas duas engrenagens que quase ninguém olha. ✨
+
+Me conta 👇 já calibrou o fluxo da sua impressora ou tá no padrão de fábrica até hoje?
+
+Salva o post pra fazer o teste do cubo no fim de semana! 📌
+
+#impressao3d #impressora3d #extrusor #filamento #manufaturaaditiva #pla #petg #maker #makerbrasil #fdm #3dprinting #calibracao #hotend #impressao3dbrasil #dicas3d #macrofotografia #tecnologia #oficina #diy
