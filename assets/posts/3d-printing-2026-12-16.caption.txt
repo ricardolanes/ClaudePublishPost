@@ -1,0 +1,26 @@
+Aquele brilho alaranjado dura uns 2 segundos. Depois é só plástico frio — e a sua paciência. 🔥
+
+Repara na sujeira queimada na ponta do bico da foto. Toda impressora tem, quase ninguém limpa — e é ela que vira o pontinho preto no meio da peça branca. 👇
+
+1️⃣ BICO É PEÇA DE CONSUMO, NÃO É ETERNO 🪫
+Latão é macio. Com PLA dura meses, mas basta um rolo com fibra de carbono, madeira ou glow in the dark pra abrir o furo de 0,4 pra 0,5 em poucas horas. Aí a parede engrossa, o encaixe para de entrar e você culpa o slicer. Filamento abrasivo pede bico de aço endurecido, sem exceção.
+
+2️⃣ LARGURA DE LINHA ≠ DIÂMETRO DO BICO 📏
+Bico de 0,4 não imprime linha de 0,4. A faixa saudável é 100% a 120% do diâmetro — de 0,4 a 0,48 mm. Abaixo disso a pressão sobe e o extrusor patina; muito acima, a linha perde adesão lateral. Ajustar esse número resolve mais problema de parede que trocar de marca de filamento.
+
+3️⃣ LIMPEZA SÓ A QUENTE 🧽
+Nunca raspe o bico frio: você arranca o revestimento junto. Aqueça a 200 °C, calce uma luva e passe a escova de latão com cuidado. 10 segundos a cada troca de cor e você elimina 90% das manchas misteriosas.
+
+4️⃣ ENTUPIU? COLD PULL ANTES DE COMPRAR OUTRO ❄️
+Aqueça a 220 °C, empurre filamento na mão, desça pra 90 °C e puxe firme. Sai um molde do interior do bico com toda a sujeira grudada. Repita até sair limpinho — resolve a maioria dos "entupimentos" sem desmontar nada.
+
+💡 DICA DE OURO: TORRE DE TEMPERATURA 🌡️
+Cada marca de filamento pede uma temperatura diferente, mesmo sendo o mesmo PLA. Imprima uma torre de 190 a 220 °C uma vez por rolo novo. 25 minutos que acabam com stringing, camada opaca e peça frágil pro resto do carretel.
+
+O bico é a menor peça da máquina e a que mais decide o resultado. Trate ele como ferramenta, não como enfeite. ✨
+
+Me conta 👇 quando foi a última vez que você trocou o bico da sua impressora?
+
+Salva o post pra fazer o cold pull no fim de semana! 📌
+
+#impressao3d #impressora3d #bico #nozzle #filamento #manufaturaaditiva #pla #petg #maker #makerbrasil #fdm #3dprinting #hotend #impressao3dbrasil #dicas3d #macrofotografia #tecnologia #oficina #diy #manutencao
