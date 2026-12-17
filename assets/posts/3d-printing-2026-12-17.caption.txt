@@ -1,0 +1,26 @@
+A impressora entrega a peça em 4 horas. O acabamento é o que leva ela de "impressa em 3D" pra "fabricada". 🛠️
+
+Essa marca áspera na foto é cicatriz de suporte — e lima pequena resolve em 2 minutos o que ninguém consegue arrumar no slicer. 👇
+
+1️⃣ COMECE PELA LIMA, NÃO PELA LIXA 🪚
+Marca de suporte é relevo, não é textura. Lixa só vai arredondar tudo em volta e deixar a região afundada. Use uma lima agulha (chata ou meia-cana) rente à superfície, sempre no mesmo sentido, até o relevo sumir. Só depois a lixa entra pra uniformizar.
+
+2️⃣ GRÃO POR GRÃO, SEM PULAR ETAPA 📏
+220 pra tirar o grosso, 400 pra apagar os riscos do 220, 600 pra fechar. Pular do 220 direto pro 600 não adianta: os riscos fundos continuam lá, só que agora brilhando. Troque o sentido do movimento a cada grão — quando os riscos antigos sumirem, pode subir.
+
+3️⃣ PLA ODEIA CALOR, ENTÃO LIXE MOLHADO 💧
+Lixar rápido e seco derrete a superfície e empasta a lixa. Pingue água com uma gota de detergente e vá devagar. Sai menos pó no ar, a lixa dura o triplo e o PLA não vira chiclete nas suas mãos.
+
+4️⃣ A LUZ RASANTE É SEU CONTROLE DE QUALIDADE 💡
+Repare na luminária da foto. Olhar a peça de frente esconde defeito; inclinar ela contra uma luz lateral mostra cada camada e cada risco que ficou. Faça esse teste antes de dizer que terminou — vai achar coisa que a mão não sentiu.
+
+💡 DICA DE OURO: EVITE O TRABALHO ANTES DELE EXISTIR ✨
+Antes de fatiar, gire a peça e pense onde o suporte vai encostar. Jogue as cicatrizes pra uma face que ninguém vê — base, costas, parte interna. 30 segundos no slicer economizam 20 minutos de lima depois.
+
+Peça boa não nasce pronta na mesa. Ela sai da impressora e passa pela sua mão. 👐
+
+Me conta 👇 você faz acabamento nas suas peças ou usa direto do jeito que sai?
+
+Salva o post pra ter a sequência de grãos na mão no próximo projeto! 📌
+
+#impressao3d #impressora3d #acabamento #posprocessamento #filamento #manufaturaaditiva #pla #petg #maker #makerbrasil #fdm #3dprinting #lixamento #impressao3dbrasil #dicas3d #oficina #tecnologia #diy #artesanato #ferramentas
