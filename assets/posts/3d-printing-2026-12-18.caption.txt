@@ -1,0 +1,26 @@
+Tem coisa mais hipnótica que ver a peça nascer camada por camada? 🌀
+
+Esse vaso espiralado coral tá no meio do processo — e é justamente no meio do processo que dá pra salvar (ou perder) uma impressão. 👇
+
+1️⃣ GEOMETRIA ESPIRAL PEDE VELOCIDADE CONSTANTE ⚙️
+Parede torcida muda de direção o tempo todo. Se a velocidade oscila, cada curva vira uma marca de brilho diferente na peça. Baixe pra 40-50 mm/s e ative o controle de aceleração: o resultado fica aquele reflexo contínuo que você vê na foto.
+
+2️⃣ VENTOINHA EM 100% É O QUE SEGURA A TORÇÃO 💨
+Repare no cooler ao lado do bico. Em peça fina e alta, a camada precisa solidificar antes da próxima chegar — senão a parede entorta e a espiral "desanda" lá pra cima. PLA: ventilação total depois da terceira camada.
+
+3️⃣ O BRIM NÃO É FRESCURA 🛡️
+Aquela borda fininha em volta da base é o que impede o canto de levantar numa peça de contato pequeno. Custa 2 minutos de impressão e 10 segundos pra destacar depois. Warping custa 5 horas.
+
+4️⃣ OLHE O TOPO, NÃO SÓ A LATERAL 🔍
+Dá pra enxergar o preenchimento aberto na camada atual. É ali que você detecta subextrusão cedo: se o padrão tá falhado ou com fio solto, pausa, limpa o bico e recomeça. Lateral bonita engana — o topo sempre conta a verdade.
+
+💡 DICA DE OURO: FILME OS 10 PRIMEIROS MINUTOS 🎥
+A maioria dos erros aparece na primeira camada e nas primeiras voltas. Deixe o celular gravando em time-lapse e assista acelerado: em 20 segundos você vê o que levaria horas pra descobrir do jeito difícil.
+
+Impressão boa é 10% de slicer e 90% de prestar atenção no que a máquina tá te mostrando. 👀
+
+Me conta 👇 você fica olhando a impressora trabalhar ou sai de perto e só volta no final?
+
+Salva aí pra conferir esses 4 pontos na sua próxima peça alta! 📌
+
+#impressao3d #impressora3d #filamento #pla #petg #manufaturaaditiva #maker #makerbrasil #fdm #3dprinting #vaso3d #impressao3dbrasil #dicas3d #oficina #tecnologia #diy #decoracao #timelapse #slicer #impressaoemandamento
