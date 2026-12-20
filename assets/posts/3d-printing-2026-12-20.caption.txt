@@ -1,0 +1,26 @@
+Essa "floresta" verde não é a peça. É o que segura ela no ar. 🌳
+
+Suporte é a parte que todo mundo joga fora — e é justamente a que decide se sua peça com saliência sai limpa ou vira espaguete. 👇
+
+1️⃣ SUPORTE EM ÁRVORE SALVA FILAMENTO E ACABAMENTO 🌲
+Tronco fino embaixo, galho se abrindo só onde encosta na peça. Gasta bem menos material que o suporte em bloco, toca em menos pontos e sai inteiro na mão. Em peça orgânica, é quase sempre a melhor escolha.
+
+2️⃣ A REGRA DOS 45° DECIDE SE VOCÊ PRECISA DE SUPORTE 📐
+Até 45° de inclinação, cada camada se apoia sozinha na de baixo. Passou disso, o bico imprime no vazio. Antes de gerar suporte, tente só girar a peça no slicer: muita saliência some com 20° de rotação — e aí você não gasta suporte nenhum.
+
+3️⃣ DISTÂNCIA DO TOPO É O AJUSTE MAIS IMPORTANTE ⚙️
+É o espaço entre o galho e a peça. Pouco (0,1 mm): gruda e você arranca pedaço junto. Muito (0,3 mm): não sustenta e a saliência cai. Comece em 0,2 mm no PLA e ajuste 0,02 por vez. Esse número sozinho resolve 80% da dor de remover suporte.
+
+4️⃣ REMOVA COM A PEÇA AINDA MORNA 🔧
+Recém-saído da mesa, o PLA está flexível e o suporte solta com muito menos esforço. Peça fria e dura = plástico quebrando onde não devia. Alicate de bico fino, puxada firme no sentido do galho, nunca de lado.
+
+💡 DICA DE OURO: PINTE SUPORTE ONDE VOCÊ QUER 🎯
+Quase todo slicer tem o pincel de suporte manual. Em vez de deixar o programa encher a peça inteira, pinte só embaixo das saliências de verdade. Metade do tempo de impressão, metade do filamento, nenhuma marca em área visível.
+
+Suporte bem pensado é peça que sai pronta. Suporte no automático é meia hora de lixa. ⏱️
+
+Me conta 👇 você usa suporte em árvore ou ainda tá no padrão do slicer?
+
+Salva aí pra ajustar antes da próxima peça com saliência! 📌
+
+#impressao3d #impressora3d #filamento #pla #petg #manufaturaaditiva #maker #makerbrasil #fdm #3dprinting #impressao3dbrasil #dicas3d #suportes3d #slicer #oficina #tecnologia #diy #overhang #makerlife
