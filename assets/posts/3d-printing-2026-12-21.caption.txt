@@ -1,0 +1,26 @@
+Esse dragão saiu da mesa assim: sem lixa, sem massa, sem pintura. 🐉
+
+Figurinha é o teste mais honesto que existe pra uma impressora. Peça funcional perdoa; miniatura com asa, chifre e escama não perdoa nada. 👇
+
+1️⃣ ALTURA DE CAMADA É O QUE DESENHA O DETALHE 📐
+Em 0,2 mm a escama vira degrau. Em 0,12 mm ela vira textura. Pra figurinha, desça pra 0,12 ou 0,08 mm — sim, a impressão dobra de tempo, mas é exatamente aí que mora a diferença entre "deu pra ver que é um dragão" e a foto acima.
+
+2️⃣ ORIENTAÇÃO VALE MAIS QUE SUPORTE 🔄
+Asa aberta e chifre pra cima são saliência pura. Antes de encher a peça de suporte, incline o modelo no slicer. Dragão deitado ~20° pra trás transforma metade das saliências em parede autossustentada — e tira marca de suporte justamente das áreas visíveis.
+
+3️⃣ COR CLARA ENTREGA MAIS FORMA 💜
+Lilás, bege, cinza-claro: tons claros espalham a luz e deixam o relevo aparecer. Preto e cores muito saturadas engolem sombra e achatam o detalhe que você levou 9 horas pra imprimir. Se for fotografar a peça, essa escolha pesa mais que o acabamento.
+
+4️⃣ VELOCIDADE BAIXA NAS PAREDES EXTERNAS 🐢
+Deixe o preenchimento rápido e segure a parede externa em 25–30 mm/s. É a única linha que aparece na peça pronta. Vibração em curva pequena vira ondulação no focinho e na ponta da asa — e isso lixa nenhuma conserta direito.
+
+💡 DICA DE OURO: ARREFECIMENTO NO MÁXIMO 💨
+Em PLA, ventoinha a 100% depois da primeira camada. Chifre, garra e ponta de asa são áreas minúsculas: sem resfriar rápido, a camada seguinte pousa em plástico ainda mole e a ponta entorta. Peça pequena = ventilação total.
+
+Detalhe de miniatura não vem do pós-processamento. Vem de camada fina, peça bem girada e parede lenta. ⚙️
+
+Me conta 👇 qual foi a última figurinha que você imprimiu?
+
+Salva aí pra configurar antes da próxima miniatura! 📌
+
+#impressao3d #impressora3d #filamento #pla #miniatura #manufaturaaditiva #maker #makerbrasil #fdm #3dprinting #impressao3dbrasil #dicas3d #figurinha3d #dragao #slicer #oficina #tecnologia #diy #makerlife #colecionaveis
