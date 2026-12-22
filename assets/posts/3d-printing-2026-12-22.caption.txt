@@ -1,0 +1,26 @@
+Se o seu extrusor está "comendo" o filamento, o problema quase nunca é o motor. É essa molinha aí do lado. 🌀⚙️
+
+Zoom no ponto onde o fio verde é mordido por duas engrenagens e empurrado pro hotend. Parece detalhe bobo, mas boa parte dos entupimentos que o pessoal culpa o bico começa aqui. 👇
+
+1️⃣ TENSÃO DEMAIS MASTIGA, DE MENOS PATINA 🔧
+Aquela mola comprimida na foto é quem define a força da mordida. Apertada demais, o dente afunda e abre um sulco no filamento — o fio afina, perde agarre e para de avançar. Frouxa demais, a engrenagem gira em falso e some material no meio da peça. Ponto certo: você consegue puxar o filamento na mão com esforço, mas sem travar o motor.
+
+2️⃣ FILAMENTO MARCADO É DIAGNÓSTICO, NÃO DEFEITO 🔍
+Tirou o fio e ele veio com uma "lixa" branca e achatada? Isso é grinding. Corte 30 cm acima da marca antes de recarregar: empurrar o trecho mastigado pra dentro vira subextrusão garantida.
+
+3️⃣ PÓ DE PLÁSTICO É O INIMIGO SILENCIOSO 🪥
+Cada dente entupido de resíduo é um dente que não puxa. Máquina desligada, solte a tensão e passe uma escova seca nos dentes. 30 segundos a cada 2 ou 3 carretéis evitam a troca de hotend.
+
+4️⃣ RETRAÇÃO DIFERENTE PRA CADA SISTEMA ↩️
+Direct drive (motor em cima do bico, como na foto) pede 0,5 a 1 mm. Bowden, com tubo longo, precisa de 4 a 6 mm. Copiar perfil da internet sem olhar isso é o jeito mais rápido de encher a peça de fiapo.
+
+💡 DICA DE OURO: ESCUTE A MÁQUINA 👂
+Um "tec… tec… tec" ritmado no extrusor é o motor pulando passo porque não consegue empurrar. Não aumente a tensão na marra: é temperatura baixa, velocidade alta ou bico entupido. A mola não resolve o que o calor não deu conta.
+
+Quem cuida dos 2 cm antes do hotend imprime muito mais tranquilo que quem só troca bico. ✨
+
+Me conta 👇 você já teve filamento mastigado no meio de uma impressão longa?
+
+Salva aí pra conferir a tensão do seu extrusor antes da próxima impressão! 📌
+
+#impressao3d #impressora3d #extrusor #filamento #manufaturaaditiva #pla #petg #maker #makerbrasil #fdm #3dprinting #directdrive #retracao #impressao3dbrasil #dicas3d #manutencao #macrofotografia #tecnologia #oficina #diy
