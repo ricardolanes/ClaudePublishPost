@@ -1,0 +1,26 @@
+Essa treliça dourada aí embaixo vai pro lixo. E é exatamente por isso que ela precisa ser bem feita. 🏗️✨
+
+Suporte não é peça: é andaime. Ele existe só pra segurar aquela curva que avança no ar e sair limpo depois. Quando dá errado, você não perde o suporte — perde a peça inteira. 👇
+
+1️⃣ A REGRA DOS 45° É O SEU TERMÔMETRO 📐
+Até 45° de inclinação, cada camada se apoia o suficiente na de baixo e imprime no ar numa boa. Passou disso, o plástico desaba. Antes de encher o modelo de suporte, gire a peça no slicer: muita coisa só precisa ser deitada ou virada 30° pra dispensar o andaime todo.
+
+2️⃣ O SEGREDO ESTÁ NO Z-GAP 🔍
+Esse é o ajuste que separa suporte que solta na mão de suporte que vira cicatriz. Em PLA, 0,1 a 0,2 mm de folga entre o topo do suporte e a peça costuma ser o ponto. Zero de folga solda tudo. Folga demais e a primeira camada da ponte fica ondulada.
+
+3️⃣ ESTRUTURA LEVE SEGURA IGUAL 🪶
+Dá vontade de botar 40% de densidade pra "garantir", mas suporte denso gasta filamento, come tempo e gruda com força. Entre 10% e 15% já segura a maioria das saliências — e sai com um empurrão de alicate em vez de estilete.
+
+4️⃣ SUPORTE SÓ NA MESA, SEMPRE QUE DER 🛬
+Deixe o slicer apoiar partindo da mesa, não em cima da própria peça. Suporte nascendo sobre superfície impressa marca, deforma e costuma quebrar no meio do caminho. Só use "em todo lugar" quando a geometria realmente obrigar.
+
+💡 DICA DE OURO: ESFRIE ANTES DE ARRANCAR ❄️
+Peça quente é peça mole. Tire da mesa, espere chegar na temperatura ambiente e só então remova o andaime. Arrancar suporte com a peça morna é o jeito mais rápido de deixar marca branca e repuxar detalhe fino.
+
+Suporte bom é aquele que você esquece que existiu assim que destacou. 🙌
+
+Me conta 👇 você é do time que gira a peça pra fugir do suporte ou do time que manda imprimir e resolve depois?
+
+Salva aí pra ajustar o Z-gap antes da sua próxima saliência! 📌
+
+#impressao3d #impressora3d #suportes #manufaturaaditiva #pla #petg #maker #makerbrasil #fdm #3dprinting #slicer #overhang #impressao3dbrasil #dicas3d #prototipagem #modelagem3d #tecnologia #oficina #diy #makercommunity
