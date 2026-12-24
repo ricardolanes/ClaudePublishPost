@@ -1,0 +1,28 @@
+A impressão inteira é decidida nos primeiros 0,2 mm. Depois disso é só repetição. 🔍🧡
+
+Essa primeira camada que o bico está desenhando aí é o alicerce: se ela colar firme e sair com a espessura certa, as outras 300 camadas vêm sozinhas. Se ela falhar, você só vai descobrir daqui a 6 horas. 👇
+
+1️⃣ MESA LIMPA VALE MAIS QUE COLA 🧼
+Gordura de dedo é o inimigo número um da aderência. Álcool isopropílico e um pano sem fiapo na PEI antes de cada impressão resolvem 90% dos descolamentos — e você nem precisa daquele bastão de cola.
+
+2️⃣ A CAMADA BOA É ESMAGADA, NÃO REDONDA 🫓
+Olha o perímetro da foto: as linhas estão achatadas e coladas uma na outra, sem sulco entre elas. Se você consegue ver o fio redondinho separado, o bico está alto demais. Se ficar transparente e ondulado, está baixo demais.
+
+3️⃣ NIVELE QUENTE, SEMPRE ♨️
+Mesa e bico dilatam. Nivelar frio e imprimir quente é medir uma coisa e usar outra. Aqueça tudo na temperatura real do material e só então rode o leveling ou ajuste o Z-offset.
+
+4️⃣ MAIS DEVAGAR E MAIS QUENTE NA PRIMEIRA 🐢
+20 a 25 mm/s e uns 5 °C a mais no bico dão tempo do plástico se ancorar na textura da mesa. É meio minuto a mais numa impressão de horas — barato demais pra pular.
+
+💡 DICA DE OURO: FIQUE OS 2 PRIMEIROS MINUTOS 👀
+Não saia de perto antes do contorno fechar. Dá pra abortar, corrigir o Z e recomeçar perdendo 2 minutos, ou voltar depois e encontrar um ninho de espaguete.
+
+Primeira camada perfeita é tipo bom café: ninguém elogia, mas sem ela o dia não anda. ☕😄
+
+E aí 👇 você ainda nivela na mão com papel ou já entregou tudo pro sensor automático?
+
+Salva esse post pra conferir antes da sua próxima impressão! 📌
+
+🎄 E um Feliz Natal pra quem vai passar a ceia ouvindo o barulhinho da impressora na sala!
+
+#impressao3d #impressora3d #primeiracamada #manufaturaaditiva #pla #petg #maker #makerbrasil #fdm #3dprinting #primeiracamadaperfeita #zoffset #aderencia #impressao3dbrasil #dicas3d #prototipagem #modelagem3d #tecnologia #oficina #diy #makercommunity
