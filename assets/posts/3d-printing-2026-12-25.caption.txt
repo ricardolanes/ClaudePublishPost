@@ -1,0 +1,28 @@
+Quatro carretéis na bancada e uma pergunta que decide tudo antes do primeiro clique: qual deles a sua peça realmente pede? 🎞️🔥
+
+Escolher filamento não é escolher cor. É escolher onde a peça vai viver: na estante, no sol do painel do carro ou dobrando mil vezes. 👇
+
+1️⃣ PLA — O REI DA BANCADA 🖤
+Imprime fácil, não empena e segura detalhe como nenhum outro. É o filamento do protótipo, do enfeite, do organizador de gaveta. O limite dele é o calor: esqueceu no carro fechado num dia quente, a peça vira escultura abstrata.
+
+2️⃣ ABS — AGUENTA O CALOR, MAS COBRA O PREÇO 💜
+Resiste a temperatura e a impacto de verdade, e aceita lixa e acetona pra ficar lisinho. Em troca encolhe ao esfriar: sem câmara fechada e mesa a 100 °C, o canto descola e a peça racha no meio. E ventile o ambiente: o cheiro não é brincadeira.
+
+3️⃣ PETG — O MEIO-TERMO QUE RESOLVE 💙
+É o que eu indico pra quem está saindo do PLA: aguenta mais calor, não é quebradiço e empena bem menos que ABS. Em compensação ele fia — suba a retração, baixe uns 10 °C no bico e aumente o Z-gap do suporte.
+
+4️⃣ TPU — O QUE DOBRA E VOLTA 💚
+É o verde saindo pro extrusor na foto. Capinha, pneu de RC, pé antiderrapante, vedação. Imprime devagar (20–30 mm/s) e de preferência em extrusor direto: em bowden ele faz laço dentro do tubo e trava.
+
+💡 DICA DE OURO: UMIDADE ESTRAGA MAIS QUE AJUSTE ERRADO 💧
+PETG, TPU e nylon bebem água do ar. Filamento molhado estala, borbulha e sai poroso por melhor que esteja o seu perfil. Saco zip com sílica ou secadora resolve o que nenhuma configuração salva.
+
+Resumo honesto: PLA pra aparecer, PETG pra funcionar, ABS pra esquentar, TPU pra dobrar. 😄
+
+Me conta 👇 qual desses quatro vive na sua impressora e qual você nunca teve coragem de encarar?
+
+Salva esse post pra consultar na hora de comprar o próximo rolo! 📌
+
+🎄 Feliz Natal pra quem ganhou carretel de presente e já está pensando no que imprimir!
+
+#impressao3d #impressora3d #filamento #pla #abs #petg #tpu #manufaturaaditiva #maker #makerbrasil #fdm #3dprinting #impressao3dbrasil #dicas3d #prototipagem #modelagem3d #tecnologia #oficina #diy #makercommunity
