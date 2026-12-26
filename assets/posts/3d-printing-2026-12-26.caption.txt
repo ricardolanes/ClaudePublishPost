@@ -1,0 +1,29 @@
+Uma bancada dessas não é bagunça: é o histórico de tudo que a impressora já te ensinou. 🧡🦊
+
+Olha a foto com calma. Cada peça ali testa uma habilidade diferente da máquina — juntas, elas dão um curso inteiro de impressão 3D. 👇
+
+1️⃣ O BARQUINHO É UM LAUDO, NÃO UM BRINQUEDO ⛵
+O Benchy tem chaminé fina, arco sem suporte e casco curvo de propósito. Saiu limpo? Retração, cooling e temperatura estão no ponto. Chaminé deformada = fluxo alto demais. Arco caído = ventoinha fraca.
+
+2️⃣ ENGRENAGEM É TESTE DE TOLERÂNCIA ⚙️
+Quando elas não encaixam, quase nunca é culpa do modelo: é o pé de elefante na primeira camada e o fluxo engordando a parede. Folga de 0,2 mm entre dentes e um chanfro de 0,4 mm na base resolvem.
+
+3️⃣ O DRAGÃO SAI DA MESA JÁ MEXENDO 🐉
+Print-in-place: as juntas são impressas com folga calculada, tudo numa peça só. Pra dar certo, nada de suporte, bico de 0,4 e camada de 0,2 no máximo. Se travar na primeira dobra, torça devagar — não force.
+
+4️⃣ O VASO É MODO ESPIRAL 🏺
+Parede única fatiada num espiral contínuo: zero costura, zero preenchimento e uma impressão rápida que parece dificílima. É o melhor "uau por hora de máquina" que existe.
+
+5️⃣ A MINIATURA COBRA CAMADA FINA 🗡️
+Rosto e dobra de capa só aparecem em 0,08–0,12 mm. Em 0,2 vira um borrão cinza. Aqui as horas a mais valem cada minuto.
+
+💡 DICA DE OURO: O CUBO VORONOI DENUNCIA TUDO 🔲
+Aquelas janelinhas hexagonais são ponte pura. Se os fios caírem ou a borda ficar peluda, o problema é cooling — não é o seu fatiador. Suba a ventoinha e baixe 5 °C no bico antes de mexer em qualquer outra coisa.
+
+E o alicate não é acessório: corte sempre o filamento em bisel com ele, nunca com a unha. A ponta esmagada é o que entope a extrusora no meio da madrugada. ✂️😄
+
+Me conta 👇 quantas dessas peças você já imprimiu? E qual delas te deu mais trabalho?
+
+Salva esse post pra usar como checklist de calibração! 📌
+
+#impressao3d #impressora3d #benchy #printinplace #vasemode #manufaturaaditiva #pla #petg #maker #makerbrasil #fdm #3dprinting #impressao3dbrasil #dicas3d #calibracao #miniaturas3d #prototipagem #modelagem3d #tecnologia #oficina #diy #makercommunity
