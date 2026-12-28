@@ -1,0 +1,26 @@
+Essa peça está te contando tudo — só que em forma de linha. 🌀🧡
+
+Dá zoom na parede desse vaso lilás. Cada listra ali é um registro do que a máquina fez naquele segundo. 👇
+
+1️⃣ LINHA UNIFORME = FLUXO CONSTANTE 📏
+Repare como as camadas têm sempre a mesma espessura. Quando surge uma listra mais clara no meio da peça, quase nunca é o modelo: é filamento arrastando no carretel. Antes de mexer no slicer, veja se a bobina gira livre.
+
+2️⃣ A CORREIA APARECE NA SUPERFÍCIE 〰️
+Tá vendo a correia preta no eixo? A tensão dela é desenhada na peça. Frouxa demais, as curvas ganham aquele eco fantasma (ringing) depois de cada canto. Dedilhe a correia como corda de violão: tem que soar firme, não mole.
+
+3️⃣ ESPIRAL NÃO TEM COSTURA — E É PROPOSITAL 🏺
+Esse acabamento liso, sem cicatriz vertical, é modo vaso: o bico sobe num espiral contínuo e nunca para pra começar camada nova. Sem ponto de início, sem blob. É o truque mais barato pra uma peça parecer profissional.
+
+4️⃣ MESA TEXTURIZADA DISPENSA COLA 🛡️
+A base fosca ali embaixo é PEI texturizado. Com PLA a 60 °C ela segura sozinha — bastão de cola só suja. Se tá soltando, o problema é gordura de dedo: álcool isopropílico resolve 90% dos casos.
+
+💡 DICA DE OURO: AQUELE FIAPO DE VAPOR 💨
+Viu a fumacinha subindo do bico? Pouca é normal. Mas se vier com estalinho e bolha na parede, é umidade no filamento. PLA absorve água em dias úmidos — 4 h a 50 °C na secadora devolve a peça lisa.
+
+E um lembrete que dói: bico de latão desgasta. Se você já imprimiu muito material com carga, aquele furo de 0,4 mm virou 0,5 — e você tá calibrando um erro que é só peça gasta. 🔧
+
+Me conta 👇 você imprime mais no modo vaso ou prefere peça com preenchimento?
+
+Salva esse post pra ler as linhas da sua próxima impressão! 📌
+
+#impressao3d #impressora3d #vasemode #modovaso #filamento #pla #petg #manufaturaaditiva #maker #makerbrasil #fdm #3dprinting #impressao3dbrasil #dicas3d #calibracao #prototipagem #decoracao3d #oficina #tecnologia #diy #slicer #makercommunity
