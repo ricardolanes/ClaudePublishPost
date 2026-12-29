@@ -1,0 +1,26 @@
+Esse fio brilhante na foto tem uns 0,4 mm e 210 °C. É ele que decide se a sua peça vai aguentar ou rachar. 🔥🧡
+
+Dá zoom onde o plástico encosta na camada de baixo. Tudo que importa acontece nesse milímetro. 👇
+
+1️⃣ A LINHA NÃO É REDONDA — E ISSO É PROPOSITAL 📏
+Repare como o cordão sai e já fica achatado. O bico extruda um cilindro, mas desce baixo o suficiente pra esmagar ele contra a camada anterior. Esse esmagamento é o que cola uma camada na outra. Bico alto demais = peça que descasca na mão. Bico baixo demais = plástico espremido pros lados e parede ondulada.
+
+2️⃣ A CURVA ENTREGA A PRESSÃO 〰️
+Viu que o fio faz um arco antes de assentar? Dentro do bico existe pressão acumulada, e ela não some na hora que o motor para. Por isso sobra material nos cantos e falta no começo da linha reta. Isso tem nome: pressure advance (ou linear advance). Calibrar leva 20 minutos e some com canto inchado pra sempre.
+
+3️⃣ SOLDA, NÃO COLA 🌡️
+Camada não gruda por encaixe — ela derrete a de baixo e vira uma peça só. Se o seu PLA quebra fácil no sentido das camadas, quase sempre é temperatura baixa ou ventoinha forte demais. Peça técnica que precisa aguentar esforço: sobe 5 °C e baixa o cooling pra 60%.
+
+4️⃣ AQUELA FUMACINHA É NORMAL (ATÉ CERTO PONTO) 💨
+Um fiapo de vapor é só plástico quente. Mas se vier com estalo e bolha na linha, é água no filamento. Rolo aberto há meses em casa úmida já basta pra estragar o acabamento. 4 h a 50 °C resolve.
+
+💡 DICA DE OURO: 75% DO BICO 🪄
+Regra simples pra altura de camada: no máximo 75% do diâmetro do bico. Com bico de 0,4 mm, não passe de 0,3 mm. Acima disso o cordão não consegue esmagar direito e a peça fica bonita por fora e fraca por dentro.
+
+Resumindo: a resistência da sua peça não nasce no slicer, nasce aqui — no instante em que o plástico ainda está mole. ✨
+
+Me conta 👇 você já calibrou o pressure advance da sua impressora ou nunca mexeu nisso?
+
+Salva esse post pra calibrar no fim de semana! 📌
+
+#impressao3d #impressora3d #bico #nozzle #filamento #pla #petg #manufaturaaditiva #maker #makerbrasil #fdm #3dprinting #impressao3dbrasil #dicas3d #calibracao #pressureadvance #camadas #macrofotografia #prototipagem #oficina #tecnologia #diy #slicer
