@@ -1,0 +1,24 @@
+Esse vaso não tem preenchimento. Nenhum. E mesmo assim fica em pé. 🌀🧡
+
+Dá zoom na parede coral: ela tem a espessura de um fio de cabelo grosso e sustenta a peça inteira sozinha. 👇
+
+1️⃣ PAREDE ÚNICA = LARGURA DE EXTRUSÃO 📏
+No modo vaso o bico sobe num espiral contínuo e imprime uma única parede. Aqui a resistência não vem do preenchimento — vem da largura da linha. Com bico de 0,4 mm, subir a extrusão de 0,42 pra 0,6 mm deixa o vaso firme sem trocar o modelo. Vaso que amassa na mão quase sempre é parede fina demais, não plástico ruim.
+
+2️⃣ A VENTOINHA É QUEM ESCULPE ❄️
+Aquela ventoinha grande do lado do bico não é enfeite. Em parede única o plástico não tem vizinha pra se apoiar: se não congelar na hora, a espiral entorta e vira barriga. Com PLA, 100% de cooling do início ao fim. Com PETG, no máximo 50% — acima disso a camada não solda e o vaso rasga sozinho.
+
+3️⃣ O TUBINHO BRANCO MUDA SUA RETRAÇÃO 🧵
+Viu a mangueira de PTFE entrando no topo do hotend? Isso é sistema bowden: o motor empurra o filamento de longe e sobra folga no caminho. Por isso bowden pede 4–6 mm de retração e direct drive só 0,5–1 mm. Copiar perfil de impressora alheia é a origem de metade dos casos de stringing.
+
+4️⃣ A BASE É A ÚNICA PARTE SÓLIDA 🛡️
+Repare no disco liso embaixo. O modo vaso imprime algumas camadas cheias no fundo antes de começar a subir. É exatamente ali que o vaso vaza água. Sobe pra 4 ou 5 camadas de base e a peça fica estanque de verdade.
+
+💡 DICA DE OURO: DESACELERA NA SUBIDA 🐢
+Como o bico nunca para, velocidade demais vira ondulação na luz. 30–40 mm/s no modo vaso já entrega aquele brilho contínuo da foto. Pressa aqui não economiza tempo: custa acabamento.
+
+Me conta 👇 seu primeiro vaso ficou em pé ou virou espaguete no meio da impressão?
+
+Salva esse post pro próximo modo vaso sair redondo! 📌
+
+#impressao3d #impressora3d #modovaso #vasemode #filamento #pla #petg #manufaturaaditiva #maker #makerbrasil #fdm #3dprinting #impressao3dbrasil #dicas3d #retracao #bowden #cooling #prototipagem #decoracao3d #oficina #tecnologia #diy #slicer #makercommunity
