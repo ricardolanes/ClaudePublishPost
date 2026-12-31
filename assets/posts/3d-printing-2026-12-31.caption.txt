@@ -1,0 +1,26 @@
+Ela saiu roxa da impressora. O pincel só está contando o resto da história. 🔮🖌️
+
+Repare: a peça inteira é um filamento roxo só. O que cria volume é um tom mais claro passado onde a luz bateria. 👇
+
+1️⃣ PINTAR SOBRE FILAMENTO COLORIDO ECONOMIZA ETAPA 🎨
+Imprimiu em roxo? Esse roxo já é sua cor de sombra. Em vez de cobrir tudo de cinza, você só acrescenta claros por cima. Funciona melhor com filamento fosco: o brilho do PLA comum reflete a luz e engana seu olho na hora de julgar o tom.
+
+2️⃣ WASH É O QUE REVELA A CAPA 🌊
+Aquelas volutas gravadas no tecido só aparecem porque a tinta escura e bem diluída escorreu pra dentro do sulco e secou lá. Água + um pingo de detergente + tinta escura. Passa generoso, deixa assentar. O relevo que você modelou no 3D finalmente vira relevo pro olho.
+
+3️⃣ HIGHLIGHT DE BORDA PEDE A PONTA, NÃO A LATERAL 🔆
+Na barra da capa o claro é uma linha finíssima. Vira o pincel de lado e usa só a pontinha, puxando ao longo da quina. Pincel chapado ali vira borrão e achata tudo de novo.
+
+4️⃣ MINIATURA FDM QUER CAMADA BAIXA E EIXO CERTO 📐
+0,08 mm de camada e a peça em pé: assim o rosto e os dedos não pegam degrau. Deitada, a linha de camada corta a face exatamente onde você menos quer. Orientação no slicer decide metade da pintura antes de você abrir um potinho.
+
+💡 DICA DE OURO: PALETA ÚMIDA 💧
+Acrílico de miniatura seca em 3 minutos na palheta seca. Um pote raso, papel toalha molhado e papel manteiga por cima mantêm a mistura viva por horas — e é o único jeito de repetir exatamente o mesmo tom amanhã.
+
+Último dia do ano é dia de terminar aquela peça parada na bancada desde setembro. 😄🎆
+
+Me conta 👇 qual impressão de 2026 você ainda não pintou?
+
+Salva esse post pra começar 2027 com pincel na mão! 📌
+
+#impressao3d #impressora3d #miniatura3d #pinturademiniaturas #filamento #pla #resina3d #manufaturaaditiva #maker #makerbrasil #fdm #3dprinting #impressao3dbrasil #dicas3d #drybrush #wash #rpg #dnd #miniaturas #hobby #oficina #prototipagem #diy #makercommunity #anonovo
